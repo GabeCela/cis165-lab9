@@ -77,3 +77,15 @@ If the user enters only negative numbers (like -8, -3, -12), 0 is greater than e
 ### 4. Distinguishing an Empty Series From a Series Containing Zero
 The program uses a **initial read** before the loop to inspect the first input. If the first number is -99, the series is empty, so the program prints "No data values were entered." and exits. If the first number is 0 (followed by -99), it passes the sentinel check, initializes largest` and smallest to 0, and prints 0 as the valid result.
 
+## How to Compile and Run (Using GitHub Codespaces)
+
+1. Open the repository on **GitHub**.
+
+2. Click the green **<> Code** button, select the **Codespaces** tab, and click **Create codespace on main** to launch GitHub's cloud editor and terminal.
+
+3. Once the terminal loads at the bottom of the screen, compile min_max.cpp using g++: bash
+   g++ -std=c++17 -Wall -Wextra min_max.cpp -o min_max
+   
+4. Run the compiled program:bash./min_max
+  
+5. Follow the instructions on the screen.
